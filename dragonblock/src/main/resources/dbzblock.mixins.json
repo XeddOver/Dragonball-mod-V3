@@ -1,0 +1,2 @@
+{ "required": true, "package": "dev.ultimateblock.dbz.mixin", "compatibilityLevel": "JAVA_21",
+  "client": ["PlayerPoseMixin"], "injectors": { "defaultRequire": 1 } }
